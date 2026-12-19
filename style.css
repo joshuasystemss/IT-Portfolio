@@ -1,0 +1,97 @@
+:root{--bg:#070b13;--ink:#eef2f8;--muted:#9aa8bd;--accent:#4aa3ff;--orange:#ff9900;--line:rgba(255,255,255,.1);--vidro:rgba(255,255,255,.045)}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{color:var(--ink);font-family:'IBM Plex Sans',system-ui,sans-serif;line-height:1.65;
+  background:radial-gradient(ellipse at 85% 0%,rgba(74,163,255,.2),transparent 50%),
+             radial-gradient(ellipse at 0% 100%,rgba(255,153,0,.09),transparent 45%),var(--bg);
+  background-attachment:fixed}
+h1,h2,h3,.navbar-brand{font-family:'Archivo',system-ui,sans-serif;letter-spacing:-.015em}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+.bi{color:var(--orange)}
+
+.vidro{background:var(--vidro);border:1px solid var(--line);border-radius:12px;backdrop-filter:blur(10px)}
+.tilt{transition:transform .15s ease,border-color .2s;will-change:transform}
+.tilt:hover{border-color:rgba(255,153,0,.6)}
+
+.topbar{background:rgba(4,6,11,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topbar .navbar-brand{font-weight:700;color:#fff}
+.topbar .nav-link{color:var(--muted);font-weight:500}
+.topbar .nav-link:hover{color:#fff}
+.topbar .nav-link .bi{margin-right:.2rem}
+
+.hero{position:relative;padding:8.5rem 0 4rem}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:linear-gradient(90deg,transparent,var(--accent),var(--orange),transparent)}
+.hero-role{color:var(--orange);font-weight:600;font-size:.95rem;margin-bottom:.8rem}
+.hero h1{font-size:clamp(2.8rem,8vw,5.2rem);font-weight:700;line-height:1.02;margin:0 0 1.2rem;color:#fff}
+.hero-lead{max-width:36rem;font-size:1.12rem;color:var(--muted);margin-bottom:1.6rem}
+.btn-accent{background:var(--orange);color:#111;border-radius:6px;padding:.75rem 1.5rem;font-weight:600}
+.btn-accent .bi{color:#111}
+.btn-accent:hover{background:#ffb133;color:#111}
+.btn-ghost{border:1px solid rgba(255,255,255,.5);color:#fff;border-radius:6px;padding:.75rem 1.5rem;margin-left:.5rem;font-weight:500}
+.btn-ghost:hover{background:#fff;color:#111}.btn-ghost:hover .bi{color:#111}
+.chips-t{display:flex;flex-wrap:wrap;gap:.4rem;max-width:36rem}
+.chips-t span{font-size:.8rem;padding:.15rem .6rem;border:1px solid var(--line);border-radius:99px;color:var(--muted);background:var(--vidro)}
+
+.cena3d{display:block;width:100%;max-width:460px;aspect-ratio:1/1;margin:0 auto}
+.cena3d.pequena{max-width:340px}
+
+.resumo-faixa{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1rem 2rem;margin-top:3rem;padding:1.2rem 1.5rem}
+.resumo-faixa>div{display:flex;gap:.8rem;align-items:center}
+.resumo-faixa .bi{font-size:1.5rem}
+.resumo-faixa small{display:block;color:var(--muted);font-size:.8rem}
+
+.section{padding:5rem 0}
+.section.alt{background:rgba(255,255,255,.025);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.section h2{font-size:clamp(1.7rem,3.5vw,2.3rem);font-weight:700;margin-bottom:2rem;color:#fff}
+.section h2 .bi{margin-right:.4rem}
+.facts{margin-top:1.5rem}
+.facts div{display:flex;gap:1rem;padding:.65rem 0;border-bottom:1px solid var(--line)}
+.facts dt{flex:0 0 7rem;color:var(--muted);font-weight:400}.facts dd{margin:0;font-weight:500}
+
+.skill-title{font-weight:700;color:#fff;margin-bottom:.4rem}
+.skill-title .bi{font-size:1.2rem;margin-right:.3rem}
+.skill-list{list-style:none;padding:0;margin:.5rem 0 0;color:var(--muted)}
+.skill-list li{padding:.2rem 0 .2rem 1rem;position:relative}
+.skill-list li::before{content:"";position:absolute;left:0;top:.85em;width:5px;height:5px;background:var(--accent);border-radius:50%}
+
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.8rem}
+.chip{background:transparent;border:1px solid var(--line);color:var(--ink);padding:.35rem .95rem;border-radius:99px}
+.chip:hover{border-color:var(--accent)}
+.chip.on{background:var(--accent);color:#06101f;border-color:var(--accent);font-weight:600}
+.projeto{height:100%;padding:1.4rem 1.5rem;border-left:4px solid var(--accent)}
+.projeto[data-cat="Segurança"]{border-left-color:var(--orange)}
+.projeto[data-cat="IA e Dados"]{border-left-color:#b58cff}
+.projeto[data-cat="Automação e IoT"],.projeto[data-cat="Infraestrutura"]{border-left-color:var(--muted)}
+.projeto.destaque{box-shadow:0 0 0 1px rgba(255,153,0,.35),0 10px 30px rgba(255,153,0,.08)}
+.projeto h3{color:#fff;margin-top:.5rem}
+.projeto p{color:#c9d2e0}
+.tag{font-size:.85rem;color:var(--muted)}
+.selo{font-size:.75rem;background:var(--orange);color:#111;padding:.1rem .55rem;border-radius:99px;font-weight:600}
+.stack{color:var(--muted)!important;font-size:.9rem}
+
+.timeline{list-style:none;padding:0;margin:0;max-width:48rem;display:grid;gap:.8rem}
+.timeline li{display:flex;align-items:center;gap:1.5rem;padding:1rem 1.3rem}
+.ano{flex:0 0 5rem;font-family:'Archivo',sans-serif;font-weight:700;color:var(--orange)}.status{font-size:.85rem;padding:.2rem .75rem;border:1px solid var(--line);border-radius:99px;white-space:nowrap}
+.status[data-s="Concluído"]{border-color:#3ecf8e;color:#3ecf8e}
+.status[data-s="Em andamento"]{border-color:var(--accent);color:var(--accent)}
+.status[data-s="Planejado"]{border-color:var(--muted);color:var(--muted)}
+.muted{color:var(--muted)}
+
+.lead-narrow{max-width:38rem;color:var(--muted)}
+.contacts{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1rem;margin-top:1.5rem}
+.contacts a{display:block;padding:1.3rem;text-decoration:none;color:var(--ink)}
+.contacts .bi{font-size:1.6rem;display:block;margin-bottom:.3rem}
+.contacts span{display:block;font-weight:700;font-family:'Archivo',sans-serif;color:#fff}
+.contacts small{color:var(--muted);overflow-wrap:anywhere}
+.rodape{padding:2.2rem 0;background:#000;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
+
+@media (max-width:991px){.cena3d{max-width:320px}.hero{padding-top:7rem}}
+@media print{body{background:#fff!important;color:#000!important}.topbar,.cena3d{display:none}.vidro{background:#fff;border-color:#999}.section h2,.projeto h3,.skill-title{color:#000}}
+@media (max-width:575px){.timeline li{flex-wrap:wrap;gap:.4rem 1rem}.ano{flex-basis:auto}}
+
+
+.recado{display:flex;gap:1rem;margin:1.8rem 0 0;padding:1.2rem 1.4rem;border-left:4px solid var(--orange)}
+.recado .bi{font-size:1.6rem}
+.recado strong{color:#fff}
+.recado p{margin:.3rem 0 0;color:#c9d2e0}
