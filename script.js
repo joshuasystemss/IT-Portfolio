@@ -8,7 +8,7 @@ const DADOS = {
   ],
     recado: {
     titulo: "Começando a carreira, com vontade de aprender",
-    texto: "Ainda não tenho experiência profissional em TI, e é por isso que busco minha primeira oportunidade. Compenso com prática: cursos, laboratórios e projetos próprios. Aprendo rápido, gosto de resolver problemas e quero entregar resultado desde o primeiro dia."
+    texto: "Ainda não tenho experiência profissional em TI, e é por isso que busco minha primeira oportunidade na área. Tenho me dedicado à prática por meio de cursos, laboratórios e projetos próprios. Aprendo rápido, gosto de resolver problemas e estou motivado a colocar meus conhecimentos em prática, contribuir com a equipe e crescer profissionalmente."
   },
   sobre: {
     p1: "Sou ex-Guarda Mirim de Montes Claros e técnico em Informática com habilitação em Desenvolvimento de Sistemas. Transito entre desenvolvimento, infraestrutura e segurança, e gosto de entender o sistema inteiro, do banco de dados à rede.",
