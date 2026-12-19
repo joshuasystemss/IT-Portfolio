@@ -72,7 +72,8 @@ const DADOS = {
     { ano: "Em curso", nome: "Engenharia Civil (4º período)", instituicao: "Unimontes", status: "Em andamento" }
   ],
   contatos: [
-    { nome: "LinkedIn", icone: "bi-linkedin", texto: "Josué Antunes", url: "https://www.linkedin.com/in/josu%C3%A9-antunes-bb7056264/" },    { nome: "GitHub", icone: "bi-github", texto: "github.com/josueantunes", url: "https://joshuasystemss.github.io/IT-Portfolio/" },
+    { nome: "LinkedIn", icone: "bi-linkedin", texto: "Josué Antunes", url: "https://www.linkedin.com/in/josu%C3%A9-antunes-bb7056264/" },    
+    { nome: "GitHub", icone: "bi-github", texto: "github.com/joshuasystemss", url: "https://joshuasystemss.github.io/IT-Portfolio/" },
     { nome: "E-mail", icone: "bi-envelope-at", texto: "antunesjosue100@gmail.com", url: "mailto:antunesjosue100@gmail.com" },
     { nome: "WhatsApp", icone: "bi-whatsapp", texto: "(38) 99130-9779", url: "https://wa.me/5538991309779" }
   ]
